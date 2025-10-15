@@ -1,0 +1,8 @@
+pyshark
+joblib
+scikit-learn
+pandas
+numpy
+tensorflow
+flask
+fastapi
